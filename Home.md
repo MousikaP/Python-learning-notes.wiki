@@ -187,7 +187,7 @@ we can't combine string and integer ,so we use format string
 
 <img width="371" height="164" alt="image" src="https://github.com/user-attachments/assets/841acc05-3529-4953-b343-a86c494c6765" />
 
-**6.expandtabs():**The expandtabs() method sets the tab size to the specified number of whitespaces.
+**6.expandtabs():** The expandtabs() method sets the tab size to the specified number of whitespaces.
 
 <img width="603" height="310" alt="image" src="https://github.com/user-attachments/assets/c5896d09-fb2c-4312-a192-6c7670816adb" />
 
