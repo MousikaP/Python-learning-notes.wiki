@@ -28,3 +28,10 @@ print(id(a)
      1.becoz language will decide what is the type of the variable depending on the value stored in it
 
      2.Everything in Python is the object.objects are created on the heap.Every object will have an address and the address is always stored in the reference.Reference is created on the stack 
+
+Day-2:(04.03.26)
+
+#learn from w3-school
+
+
+
