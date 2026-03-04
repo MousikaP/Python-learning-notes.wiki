@@ -43,8 +43,23 @@ python comes under Procedural,object and functional oriented
 
 Platform independent
 
-<img width="192" height="177" alt="image" src="https://github.com/user-attachments/assets/0d4c0dad-5fc2-492f-a268-d6d72b7215d5" />
+**2.How Python works**
 
+<img width="300" height="177" alt="image" src="https://github.com/user-attachments/assets/0d4c0dad-5fc2-492f-a268-d6d72b7215d5" />
+
+**3.variables**
+
+**Camel Case:** Each word, except the first, starts with a capital letter
+
+eg: myVariableName = "John"
+
+**Pascal Case:** Each word starts with a capital letter
+
+eg: MyVariableName = "John"
+
+**Snake Case:** Each word is separated by an underscore character
+
+eg: my_variable_name = "John"
 
 
 
