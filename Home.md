@@ -49,17 +49,97 @@ Platform independent
 
 **3.variables**
 
-**Camel Case:** Each word, except the first, starts with a capital letter
+-->**Camel Case:** Each word, except the first, starts with a capital letter
 
 eg: myVariableName = "John"
 
-**Pascal Case:** Each word starts with a capital letter
+-->**Pascal Case:** Each word starts with a capital letter
 
 eg: MyVariableName = "John"
 
-**Snake Case:** Each word is separated by an underscore character
+-->**Snake Case:** Each word is separated by an underscore character
 
 eg: my_variable_name = "John"
+
+-->**Global variable**
+
+Create a variable outside of a function, and use it inside the function
+
+eg:
+
+x = "awesome"
+
+def myfunc():
+
+  print("Python is " + x)
+
+myfunc()
+
+Output: Python is awesome
+
+-->**Local variable**
+
+Create a variable inside a function, with the same name as the global variable
+
+eg:
+
+x = "awesome"
+
+def myfunc():
+
+  x = "fantastic"
+
+  print("Python is " + x)
+
+myfunc()
+
+print("Python is " + x)
+
+output: 
+
+Python is fantastic   #it is local variable works only inside the function
+
+Python is awesome     #it is global variable works outside the function also
+
+-->**Global keyword**
+
+if we use global keyword inside the fun means it belongs to global scope
+
+eg:
+
+x="awesome"
+
+def myfunc():
+
+  global x
+
+  x = "fantastic"
+
+myfunc()
+
+print("Python is " + x)
+
+output: Python is fantastic    #we use global inside the fun means,x will get updated 
+
+3.**Data Type**
+
+-->frozenset
+
+A frozenset is an immutable version of a set.
+
+That means:
+
+Elements cannot be added
+
+Elements cannot be removed
+
+Elements cannot be modified
+
+eg:
+
+<img width="717" height="441" alt="image" src="https://github.com/user-attachments/assets/d7afd9e1-6fc1-49c7-8813-d0e8d5cf32cc" />
+
+
 
 
 
