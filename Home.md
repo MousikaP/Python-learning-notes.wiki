@@ -167,7 +167,7 @@ we can't combine string and integer ,so we use format string
 
 --String Methods
 
-**1.capitalize:**First character is converted to upper case, and all other characters are converted to lower case.If number start means ,number will come after all other characters get converted to lowercase.
+**1.capitalize:** First character is converted to upper case, and all other characters are converted to lower case.If number start means ,number will come after all other characters get converted to lowercase.
 
 <img width="424" height="427" alt="image" src="https://github.com/user-attachments/assets/90e7954e-8042-4b64-bcd6-e24b28414508" />
 
