@@ -167,29 +167,91 @@ we can't combine string and integer ,so we use format string
 
 --String Methods
 
+
 **1.capitalize:** First character is converted to upper case, and all other characters are converted to lower case.If number start means ,number will come after all other characters get converted to lowercase.
+
 
 <img width="424" height="427" alt="image" src="https://github.com/user-attachments/assets/90e7954e-8042-4b64-bcd6-e24b28414508" />
 
+
 **2.casefold()**: The casefold() method returns a string where all the characters are lower case.Both lower() and casefold() output looks similar but for unicode--it is different
+
 
 <img width="472" height="463" alt="image" src="https://github.com/user-attachments/assets/92204bf4-c564-4f77-ac4a-e4a503267a3c" />
 
+
 **3.center():** The center() method will center align the string, using a specified character (space is default) as the fill character.
+
 
 <img width="449" height="179" alt="image" src="https://github.com/user-attachments/assets/3dbdfaba-37e7-4b29-97c8-ae25824520cd" />
 
+
 **4.count():** The count() method returns the number of times a specified value appears in the string.
+
 
 <img width="955" height="332" alt="image" src="https://github.com/user-attachments/assets/2310ddb2-e8b7-4049-90b3-4081ee97563b" />
 
+
 **5.endswith():** The endswith() method returns True if the string ends with the specified value, otherwise False.
+
 
 <img width="371" height="164" alt="image" src="https://github.com/user-attachments/assets/841acc05-3529-4953-b343-a86c494c6765" />
 
+
 **6.expandtabs():** The expandtabs() method sets the tab size to the specified number of whitespaces.
 
+
 <img width="603" height="310" alt="image" src="https://github.com/user-attachments/assets/c5896d09-fb2c-4312-a192-6c7670816adb" />
+ 
+
+**7.find() and index():** The find() method finds the first occurrence of the specified value.
+The find() method returns -1 if the value is not found.
+
+The find() method is almost the same as the [index()] method, the only difference is that the index() method raises an exception if the value is not found.
+
+
+<img width="632" height="582" alt="image" src="https://github.com/user-attachments/assets/f7559b0e-1f80-4cb1-9719-bba986b381ea" />
+
+
+**8.format():** The format() method formats the specified value(s) and insert them inside the string's placeholder.The placeholder is defined using curly brackets: {}. The format() method returns the formatted string.
+
+
+<img width="841" height="292" alt="image" src="https://github.com/user-attachments/assets/769f28e2-3f2b-427d-9af1-16eedda9d807" />
+
+
+**9.format_map():** The format_map() method formats the specified values of a dictionary and insert them inside the string's placeholders.The format_map() method returns the formatted string.
+
+
+<img width="767" height="211" alt="image" src="https://github.com/user-attachments/assets/36c5865e-ec13-44fa-b9c9-8804b60bb753" />
+
+
+<img width="740" height="419" alt="image" src="https://github.com/user-attachments/assets/936e5312-7806-419c-a900-14b53bb6982f" />
+
+
+**10.isalnum():** The isalnum() method returns True if all the characters are alphanumeric, meaning alphabet letter (a-z) and numbers (0-9).These are not alnum(space)!#%&? etc.
+
+
+<img width="961" height="333" alt="image" src="https://github.com/user-attachments/assets/0489eb44-ceb1-4a62-b580-bbf9dfcdd10c" />
+
+
+**11.isalpha():** The isalpha() method returns True if all the characters are alphabet letters (a-z)
+
+
+<img width="305" height="212" alt="image" src="https://github.com/user-attachments/assets/cf2175b2-c701-45bd-b474-99313eb0e21b" />
+
+
+**12.** The isascii() method returns True if all the characters are ascii characters  (a-z)
+
+<img width="504" height="322" alt="image" src="https://github.com/user-attachments/assets/131a914a-ae54-4a70-bf0b-b1b1d7acd637" />
+
+
+
+
+
+
+
+
+
 
 
 
