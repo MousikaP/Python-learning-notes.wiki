@@ -351,6 +351,33 @@ x = 3
 
 print(x)
 
+<img width="462" height="151" alt="image" src="https://github.com/user-attachments/assets/e0347f20-0511-4ab5-84e2-35b26be2d209" />
+
+2.Identity operator
+
+Identity operators are used to compare the objects, not if they are equal, but if they are actually the same object, with the same memory location:
+
+**           is,  is not          **
+
+
+<img width="381" height="204" alt="image" src="https://github.com/user-attachments/assets/9eb224be-941a-4dbb-aef6-d48c94cb7a97" />
+
+
+<img width="499" height="125" alt="image" src="https://github.com/user-attachments/assets/eed35076-6765-4bf7-b8c1-8fb23f027421" />
+
+
+3.Membership Operators
+
+**               in,   not in  **
+
+<img width="404" height="164" alt="image" src="https://github.com/user-attachments/assets/ba7b4f9d-31b8-4f94-84db-af3b5a2a69da" />
+
+.
+.
+.
+
+<img width="786" height="187" alt="image" src="https://github.com/user-attachments/assets/2c5d3e92-733e-4b0e-b4ea-2becceb2b616" />
+
 
 
 
