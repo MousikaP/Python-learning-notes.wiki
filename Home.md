@@ -240,15 +240,116 @@ The find() method is almost the same as the [index()] method, the only differenc
 <img width="305" height="212" alt="image" src="https://github.com/user-attachments/assets/cf2175b2-c701-45bd-b474-99313eb0e21b" />
 
 
-**12.** The isascii() method returns True if all the characters are ascii characters  (a-z)
+
+**12.isascii():** The isascii() method returns True if all the characters are ascii characters  (a-z)
 
 <img width="504" height="322" alt="image" src="https://github.com/user-attachments/assets/131a914a-ae54-4a70-bf0b-b1b1d7acd637" />
 
+**13.isdecimal():** The isdecimal() method returns True if all the characters are decimals (0-9)
+
+
+<img width="746" height="304" alt="image" src="https://github.com/user-attachments/assets/f8875308-62bf-4050-a343-ecbb314fe4b5" />
+
+
+**14.isdigit():** : check whether it contains digit or not(only character 0-9),^2 is also considerd as digit
+
+**15.
 
 
 
 
 
+
+
+
+**7.boolean**
+
+1.__len__
+
+<img width="455" height="182" alt="image" src="https://github.com/user-attachments/assets/4a0521bc-4ee1-4bba-aa58-63afb56484f8" />
+
+<img width="541" height="213" alt="image" src="https://github.com/user-attachments/assets/5c4336ec-8077-4b1e-b4c7-6236a5c0dd71" />
+
+2.isinstance()
+
+isinstance() is used to check the type of a variable or object.
+
+<img width="518" height="219" alt="image" src="https://github.com/user-attachments/assets/fb6eb7b8-b210-4174-922f-5128b72b2f66" />
+
+**8.Operators**
+
+----->Assignment operator:
+
+1.&=(Bitwise AND assignment)
+<img width="205" height="92" alt="image" src="https://github.com/user-attachments/assets/de334587-8b27-4675-9421-65494ee945ab" />
+
+
+Explaination:
+
+6 in binary = 110
+
+3 in binary = 011
+
+AND result  = 010 = 2
+
+2.|=(Bitwise OR assignment)
+
+<img width="179" height="88" alt="image" src="https://github.com/user-attachments/assets/5ab8cf1f-2f89-4024-85b0-9d0c04c644ff" />
+
+Explaination:
+
+6 = 110
+
+3 = 011
+
+OR = 111 = 7
+
+
+3.^=(Bitwise EXOR assignment)
+
+<img width="194" height="96" alt="image" src="https://github.com/user-attachments/assets/150766a9-d0f4-411f-ab6a-cc163133503e" />
+
+Explaination:(same value=0,diff value=1)
+
+110
+
+011
+
+---
+
+101 = 5
+
+4.>>= (Right shift assignment)
+
+<img width="162" height="91" alt="image" src="https://github.com/user-attachments/assets/f5554e68-6124-4813-8f73-3e42887e265b" />
+
+Explaination:
+
+16 = 10000
+
+shift right 2 → 00100
+
+5.<<= (Left shift assignment)
+
+<img width="182" height="104" alt="image" src="https://github.com/user-attachments/assets/89ba37a1-e141-4542-acef-c380474cb28e" />
+
+
+Explaination:
+
+5 = 101
+
+shift left → 1010
+
+
+6.:= (Walrus operator)
+
+<img width="202" height="82" alt="image" src="https://github.com/user-attachments/assets/1363406c-d623-4806-8980-af64ed59e202" />
+
+Explaination:
+
+x = 3
+
+print(x)
 
 
 
