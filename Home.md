@@ -71,7 +71,7 @@ x = "awesome"
 
 def myfunc():
 
-  print("Python is " + x)
+             print("Python is " + x)
 
 myfunc()
 
@@ -87,9 +87,9 @@ x = "awesome"
 
 def myfunc():
 
-  x = "fantastic"
+         x = "fantastic"
 
-  print("Python is " + x)
+         print("Python is " + x)
 
 myfunc()
 
@@ -111,9 +111,9 @@ x="awesome"
 
 def myfunc():
 
-  global x
+           global x
 
-  x = "fantastic"
+           x = "fantastic"
 
 myfunc()
 
@@ -121,7 +121,7 @@ print("Python is " + x)
 
 output: Python is fantastic    #we use global inside the fun means,x will get updated 
 
-3.**Data Type**
+4.**Data Type**
 
 -->frozenset
 
@@ -138,6 +138,16 @@ Elements cannot be modified
 eg:
 
 <img width="717" height="441" alt="image" src="https://github.com/user-attachments/assets/d7afd9e1-6fc1-49c7-8813-d0e8d5cf32cc" />
+
+****5. how to print Random number in python****
+
+Python does not have a random() function to make a random number, but Python has a built-in module called [random] that can be used to make random numbers
+
+Import the random module, and display a random number from 1 to 10:
+
+<img width="422" height="323" alt="image" src="https://github.com/user-attachments/assets/73b6f4a3-d3f8-409d-806e-28918a3b8f65" />
+
+
 
 
 
