@@ -147,6 +147,46 @@ Import the random module, and display a random number from 1 to 10:
 
 <img width="422" height="323" alt="image" src="https://github.com/user-attachments/assets/73b6f4a3-d3f8-409d-806e-28918a3b8f65" />
 
+**6.string**
+
+-->slicing string
+
+<img width="237" height="264" alt="image" src="https://github.com/user-attachments/assets/de69acea-6076-4302-af34-d8963c29e033" />
+
+-->Modify string
+
+<img width="434" height="663" alt="image" src="https://github.com/user-attachments/assets/5a0cfbfb-fc4d-46e7-bff9-e3f4c2484a16" />
+
+<img width="1496" height="188" alt="image" src="https://github.com/user-attachments/assets/906795b1-1b3c-441e-af26-650cd506ef21" />
+
+-->format string
+
+we can't combine string and integer ,so we use format string
+
+<img width="691" height="802" alt="image" src="https://github.com/user-attachments/assets/f24b0841-24b7-4ebf-81f8-a422ebe4e933" />
+
+--String Methods
+
+**1.capitalize:**First character is converted to upper case, and all other characters are converted to lower case.If number start means ,number will come after all other characters get converted to lowercase.
+
+<img width="424" height="427" alt="image" src="https://github.com/user-attachments/assets/90e7954e-8042-4b64-bcd6-e24b28414508" />
+
+**2.casefold()**: The casefold() method returns a string where all the characters are lower case.Both lower() and casefold() output looks similar but for unicode--it is different
+
+<img width="472" height="463" alt="image" src="https://github.com/user-attachments/assets/92204bf4-c564-4f77-ac4a-e4a503267a3c" />
+
+**3.center():** The center() method will center align the string, using a specified character (space is default) as the fill character.
+
+<img width="449" height="179" alt="image" src="https://github.com/user-attachments/assets/3dbdfaba-37e7-4b29-97c8-ae25824520cd" />
+
+**4.count():** The count() method returns the number of times a specified value appears in the string.
+
+<img width="955" height="332" alt="image" src="https://github.com/user-attachments/assets/2310ddb2-e8b7-4049-90b3-4081ee97563b" />
+
+
+
+
+
 
 
 
