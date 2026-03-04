@@ -1,5 +1,5 @@
 
- ****EVERYTHING IS OBJECT IN PYTHON**** 
+ ****EVERYTHING IS OBJECT IN PYTHON**** (Python is object oriented program)
 
 DAY-1:(03.03.26)
 
