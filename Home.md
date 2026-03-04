@@ -22,3 +22,9 @@ print(id(a)
 140730786936072
 
 **--->variable in Python stores a reference to an object, not the actual value itself**
+
+**--->Python is Dynamically typed Programing language**
+
+     1.becoz language will decide what is the type of the variable depending on the value stored in it
+
+     2.Everything in Python is the object.objects are created on the heap.Every object will have an address and the address is always stored in the reference.Reference is created on the stack 
