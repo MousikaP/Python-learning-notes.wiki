@@ -33,5 +33,21 @@ Day-2:(04.03.26)
 
 #learn from w3-school
 
+**1.INTRODUCTION**
+
+Guido van Rossum --February 20, 1991
+
+High level Language
+
+python comes under Procedural,object and functional oriented
+
+Platform independent
+
+<img width="192" height="177" alt="image" src="https://github.com/user-attachments/assets/0d4c0dad-5fc2-492f-a268-d6d72b7215d5" />
+
+
+
+
+
 
 
