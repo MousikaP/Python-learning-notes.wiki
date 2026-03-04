@@ -183,6 +183,15 @@ we can't combine string and integer ,so we use format string
 
 <img width="955" height="332" alt="image" src="https://github.com/user-attachments/assets/2310ddb2-e8b7-4049-90b3-4081ee97563b" />
 
+**5.endswith():** The endswith() method returns True if the string ends with the specified value, otherwise False.
+
+<img width="371" height="164" alt="image" src="https://github.com/user-attachments/assets/841acc05-3529-4953-b343-a86c494c6765" />
+
+**6.expandtabs():**The expandtabs() method sets the tab size to the specified number of whitespaces.
+
+<img width="603" height="310" alt="image" src="https://github.com/user-attachments/assets/c5896d09-fb2c-4312-a192-6c7670816adb" />
+
+
 
 
 
