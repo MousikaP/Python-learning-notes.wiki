@@ -376,7 +376,34 @@ Identity operators are used to compare the objects, not if they are equal, but i
 .
 .
 
+** HOW TO USE AND & OR**
+
 <img width="786" height="187" alt="image" src="https://github.com/user-attachments/assets/2c5d3e92-733e-4b0e-b4ea-2becceb2b616" />
+
+
+**9.List**
+
+--> change List Item
+
+<img width="845" height="615" alt="image" src="https://github.com/user-attachments/assets/abbbe1a5-62b9-474a-bf71-7ebac9a7cad3" />
+
+-->Insert Item with specified index
+
+<img width="554" height="236" alt="image" src="https://github.com/user-attachments/assets/e0c324a7-e008-4f35-af63-dac11541b290" />
+
+-->Extend List
+
+<img width="663" height="264" alt="image" src="https://github.com/user-attachments/assets/743f8512-ae95-4b00-b6c7-04a5ce879e12" />
+
+
+-->Remove() : remove the particular element.If two element has same word,it will remove the 1st word
+
+<img width="825" height="358" alt="image" src="https://github.com/user-attachments/assets/413c7862-6e12-4537-81db-c630fc9ef7d4" />
+
+-->pop() : remove the specified index.if we put only pop () then it will remove the last element.
+
+<img width="753" height="797" alt="image" src="https://github.com/user-attachments/assets/78e2efd6-dc21-4af0-b9f6-f7679b91117d" />
+
 
 
 
