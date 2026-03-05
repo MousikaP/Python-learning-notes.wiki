@@ -404,15 +404,40 @@ Identity operators are used to compare the objects, not if they are equal, but i
 
 <img width="753" height="797" alt="image" src="https://github.com/user-attachments/assets/78e2efd6-dc21-4af0-b9f6-f7679b91117d" />
 
+<img width="887" height="251" alt="image" src="https://github.com/user-attachments/assets/280487fd-a5bd-48f6-bea4-4128e368f04e" />
 
 
+Day-3:(05.03.26)
+
+-->del :del will delete the entire list
+
+<img width="703" height="496" alt="image" src="https://github.com/user-attachments/assets/41a91383-0f42-4e15-96fe-8c7858ff59cf" />
 
 
+-->clear :The [clear()] method empties the list.The list still remains, but it has no content.
 
 
+<img width="507" height="88" alt="image" src="https://github.com/user-attachments/assets/47531e0d-4146-424e-9d42-9a7462a9d1a6" />
 
 
+-->List comprehension : List comprehension creates a new list without modifying the original list.
 
+
+<img width="553" height="485" alt="image" src="https://github.com/user-attachments/assets/c8ae18b2-c590-46e1-a35f-10cea11b3fb6" />
+
+
+-->sort() : if we use sort() means it will sort the result in ascending order...if we want descending order means use ___.sort(reverse=True)
+
+<img width="991" height="534" alt="image" src="https://github.com/user-attachments/assets/6d7894e0-21c8-4533-a6b3-dd6a0f4012cf" />
+
+-->copy(),list(),[:]
+ 
+<img width="382" height="734" alt="image" src="https://github.com/user-attachments/assets/1bc6981a-f371-4a4c-9239-c3b9967ae9eb" />
+
+
+-->join two list in 3 ways ( + ,join two lists is by appending all the items from list2 into list1,extend() )
+
+<img width="476" height="423" alt="image" src="https://github.com/user-attachments/assets/d788becb-3ee7-4988-9f5a-7090a95636f5" />
 
 
 
