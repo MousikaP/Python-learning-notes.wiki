@@ -496,3 +496,72 @@ If you want to multiply the content of a tuple a given number of times, you can 
 
 
 **11.set**
+
+unordered,unchangeable,unindexed(mutable---Set items are unchangeable, but you can remove items and add new items)->does not allow duplicate values
+
+1. Add items: add()
+
+2. Add set: update()
+
+3.Add any iterable
+
+<img width="766" height="506" alt="image" src="https://github.com/user-attachments/assets/f95f5ebc-7f34-4d48-9b8e-725d4860e98c" />
+
+4. Remove Item
+
+To remove an item in a set, use the [remove()], or the [discard()]method.
+
+
+####### Note: If the item to remove does not exist, [discard()] will NOT raise an error but remove will give error ####
+
+
+<img width="490" height="438" alt="image" src="https://github.com/user-attachments/assets/3b125314-610c-46a3-90aa-5baae8809076" />
+
+5.pop() : in set,pop will remove the element randomly
+
+<img width="562" height="574" alt="image" src="https://github.com/user-attachments/assets/711ea6cc-1600-40d2-b936-089bc9e230b5" />
+
+6.clear() ,del
+
+<img width="507" height="253" alt="image" src="https://github.com/user-attachments/assets/aff717ee-5c55-4d6d-8b2e-6acc4a9f29f3" />
+
+7.join sets
+
+            There are several ways to join two or more sets in Python.
+
+                 The [union()] and [update()] methods joins all items from both sets.
+
+                 The [intersection()] method keeps ONLY the duplicates.
+
+                 The [difference()] method keeps the items from the first set that are not in the other set(s).
+
+                 The [symmetric_difference()] method keeps all items EXCEPT the duplicates.
+
+-->union {or} (|) 
+
+<img width="890" height="589" alt="image" src="https://github.com/user-attachments/assets/155345a6-0f4b-439f-b0e1-13444090a1f3" />
+
+--> update()
+
+both union and update are same.both will remove the duplicate
+
+The [update()] method inserts all items from one set into another.
+
+The [update()] changes the original set, and does not return a new set.
+
+<img width="464" height="454" alt="image" src="https://github.com/user-attachments/assets/a57570f2-c11b-443c-bdd0-acc3da992e3c" />
+
+
+8.frozenset
+
+frozenset is an immutable version of a set.
+
+Like sets, it contains unique, unordered, unchangeable elements.
+
+Unlike sets, elements cannot be added or removed from a frozenset.
+
+<img width="986" height="203" alt="image" src="https://github.com/user-attachments/assets/e9375d83-0bd2-4c4d-a7fb-fa82f1237a6f" />
+
+
+**12.Dictionaries**
+
