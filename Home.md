@@ -383,6 +383,8 @@ Identity operators are used to compare the objects, not if they are equal, but i
 
 **9.List**
 
+*ordered,changable,allow duplicate
+
 --> change List Item
 
 <img width="845" height="615" alt="image" src="https://github.com/user-attachments/assets/abbbe1a5-62b9-474a-bf71-7ebac9a7cad3" />
@@ -440,10 +442,57 @@ Day-3:(05.03.26)
 <img width="476" height="423" alt="image" src="https://github.com/user-attachments/assets/d788becb-3ee7-4988-9f5a-7090a95636f5" />
 
 
+**10.Tuple**
+
+*ordered and unchanged-(immutable),allow duplicate value
+
+       if tuple contains one element compulsoryly to put ("__",)
+
+Tuples are unchangeable, meaning that you cannot change, add, or remove items once the tuple is created.
+  
+       
+<img width="476" height="165" alt="image" src="https://github.com/user-attachments/assets/97ef2a88-8a6e-433e-a60b-99702de98842" />
+
+
+1.if any modiffication want in tuple ,1st need to convert as list and after change to tuple
+
+2. Add tuple to a tuple: You are allowed to add tuples to tuples, so if you want to add one item, (or many), create a new tuple with the item(s), and add it to the existing tuple
+
+<img width="514" height="129" alt="image" src="https://github.com/user-attachments/assets/14814682-bdf1-4f84-9fa1-e4d0ad98d060" />
+
+3.The [del] keyword can delete the tuple completely:
+
+             thistuple = ("apple", "banana", "cherry")
+
+             del thistuple
+
+             print(thistuple) #this will raise an error because the tuple no longer exists
+
+
+4. unpacking a tuple
+
+            When we create a tuple, we normally assign values to it. This is called "packing" a tuple
+
+            But, in Python, we are also allowed to extract the values back into variables. This is called "unpacking"
+
+<img width="473" height="172" alt="image" src="https://github.com/user-attachments/assets/66ae0ce0-221b-4ff1-9b5d-a271180c001d" />
+
+5. Using Asterisk*
+
+<img width="663" height="272" alt="image" src="https://github.com/user-attachments/assets/360fca35-d6ce-4b26-9ab3-877ad91fb19a" />
+
+6. join two tuples using (+)
+
+<img width="664" height="162" alt="image" src="https://github.com/user-attachments/assets/dd951d70-ddce-4ab5-a46e-736755fb0dc6" />
+
+7.Multiply Tuples
+
+If you want to multiply the content of a tuple a given number of times, you can use the * operator:
+
+<img width="961" height="157" alt="image" src="https://github.com/user-attachments/assets/86769c19-15d5-4e22-9664-a71bc000ba86" />
+
+8.Tuple method : Python has two built-in methods that you can use on tuples.(count(),index())
 
 
 
-
-
-
-
+**11.set**
