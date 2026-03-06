@@ -684,7 +684,7 @@ Function is a reusable block of code used to perform a specific task in Python. 
 
 *kwargs= do know how many keyword arguments are passed---->dictionary
 
-3.Python scope
+3.Python scope(L-E-G-B)
 
                                                1. Local - Inside the current function
                                                 
@@ -693,5 +693,29 @@ Function is a reusable block of code used to perform a specific task in Python. 
                                                3. Global - At the top level of the module
            
                                                4. Built-in - In Python's built-in namespace
+
+<img width="994" height="189" alt="image" src="https://github.com/user-attachments/assets/e20b71d1-5d2b-4040-b803-bdae5a53da00" />
+
+<img width="737" height="190" alt="image" src="https://github.com/user-attachments/assets/90f25cdd-8df8-48f5-bf37-1bbd7dddfb3f" />
+
+4.Decorators:(wrapping concept is call decorator)----Decorator = a function that adds extra functionality to another function without modifying it.
+
+                                  Decorators let you add extra behavior to a function, without changing the function's code.
+
+                                  A decorator is a function that takes another function as input and returns a new function.
+
+5.Lambda :
+
+                                 A lambda function is a small anonymous function.
+
+                                 A lambda function can take any number of arguments, but can only have one expression.
+
+<img width="430" height="351" alt="image" src="https://github.com/user-attachments/assets/9fdd6543-4fa7-447c-b7db-cbe1774d17ca" />
+
+
+<img width="690" height="657" alt="image" src="https://github.com/user-attachments/assets/7923bc1a-e405-4a36-852d-558f4e3caa64" />
+
+6.Recursion :a function calling itself
+
 
 
