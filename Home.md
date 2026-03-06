@@ -678,8 +678,20 @@ Function is a reusable block of code used to perform a specific task in Python. 
 <img width="340" height="194" alt="image" src="https://github.com/user-attachments/assets/c1787248-0144-40d0-bd9a-8d69c17ab320" />
 
 
+2.*args & *kwargs
+
 *args= used  when no.of arguments are unknown---->tuple
 
 *kwargs= do know how many keyword arguments are passed---->dictionary
+
+3.Python scope
+
+                                               1. Local - Inside the current function
+                                                
+                                               2. Enclosing - Inside enclosing functions (from inner to outer)
+                       
+                                               3. Global - At the top level of the module
+           
+                                               4. Built-in - In Python's built-in namespace
 
 
