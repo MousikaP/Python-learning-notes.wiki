@@ -657,7 +657,29 @@ Day-4:(06.03.26)
 <img width="626" height="183" alt="image" src="https://github.com/user-attachments/assets/19f44ec8-366e-4ce9-83d0-d531a9ba0489" />
 
 
+
+
 **14.Functions**
 
+Function is a reusable block of code used to perform a specific task in Python. It helps reduce code repetition and improves readability.
+
+<img width="1107" height="842" alt="image" src="https://github.com/user-attachments/assets/549e7c1a-4f71-4c17-9035-4c3cc32db773" />
+
+
+1.parameter vs argument
+
+<img width="766" height="104" alt="image" src="https://github.com/user-attachments/assets/b98e1041-2157-4d87-99bc-2f814b36a455" />
+
+
+<img width="957" height="942" alt="image" src="https://github.com/user-attachments/assets/fc01e280-1e25-44cc-9d72-be097c85a349" />
+
+-->By default it takes,if any argument is not passed but called in fun means 
+
+<img width="340" height="194" alt="image" src="https://github.com/user-attachments/assets/c1787248-0144-40d0-bd9a-8d69c17ab320" />
+
+
+*args= used  when no.of arguments are unknown---->tuple
+
+*kwargs= do know how many keyword arguments are passed---->dictionary
 
 
