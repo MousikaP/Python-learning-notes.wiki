@@ -543,25 +543,83 @@ To remove an item in a set, use the [remove()], or the [discard()]method.
 
 --> update()
 
-both union and update are same.both will remove the duplicate
+                                           both union and update are same.both will remove the duplicate
 
-The [update()] method inserts all items from one set into another.
+                                           The [update()] method inserts all items from one set into another.
 
-The [update()] changes the original set, and does not return a new set.
+                                           The [update()] changes the original set, and does not return a new set.
 
 <img width="464" height="454" alt="image" src="https://github.com/user-attachments/assets/a57570f2-c11b-443c-bdd0-acc3da992e3c" />
 
 
 8.frozenset
 
-frozenset is an immutable version of a set.
+                         frozenset is an immutable version of a set.
 
-Like sets, it contains unique, unordered, unchangeable elements.
+                         Like sets, it contains unique, unordered, unchangeable elements.
 
-Unlike sets, elements cannot be added or removed from a frozenset.
+                         Unlike sets, elements cannot be added or removed from a frozenset.
 
 <img width="986" height="203" alt="image" src="https://github.com/user-attachments/assets/e9375d83-0bd2-4c4d-a7fb-fa82f1237a6f" />
 
 
 **12.Dictionaries**
 
+                                     stored as a key : value pairs
+
+                                     dictionary is a collection which is ordered*, changeable and do not allow duplicates.
+
+                                     if duplicate present in the dictionary means it will overwrite by the new values
+
+1.accessing item
+
+You can access the items of a dictionary by referring to its key name, inside square brackets or **using get()**
+
+<img width="328" height="360" alt="image" src="https://github.com/user-attachments/assets/41575372-04b0-4669-8a3d-71f21d2aa2a5" />
+
+2.get keys
+
+The [keys()] method will return a list of all the keys in the dictionary.
+
+<img width="930" height="309" alt="image" src="https://github.com/user-attachments/assets/2d7a4bf2-b836-401c-b17b-31ce457508c6" />
+
+3.get values
+
+The [values()] method will return a list of all the values in the dictionary
+
+<img width="860" height="316" alt="image" src="https://github.com/user-attachments/assets/9e0edf5d-7c37-4fa8-b571-5768ec254420" />
+
+4.get items
+
+The [items()] method will return each item in a dictionary, as tuples in a list.
+
+<img width="1182" height="316" alt="image" src="https://github.com/user-attachments/assets/b747f3e7-927d-4fae-8d6f-82675c594e0e" />
+
+5.change value and update dictionary [ add item and update dictionary] both had same procedure
+
+<img width="992" height="471" alt="image" src="https://github.com/user-attachments/assets/5067c927-a754-4c88-9948-cdd5645931bc" />
+
+
+6.Remove dictionary items
+
+                    1.pop(): The [pop()] method removes the item with the specified key name.
+
+                    2.popitem(): The [popitem()] method removes the last inserted item.
+
+                    3.del : The [del] keyword removes the item with the specified key name.
+
+                    4. clear : The [clear()] method empties the dictionary
+
+<img width="752" height="670" alt="image" src="https://github.com/user-attachments/assets/aea27633-5e18-4995-bfff-2cc63f6d7de6" />
+
+7.copy a dictionary
+
+we cannot copy a dictionary simply by typing dict2 = dict1, because: dict2 will only be a reference to dict1, and changes made in dict1 will automatically also be made in dict2.
+
+*There are ways to make a copy, one way is to use the built-in Dictionary method [copy()].
+
+*Another way to make a copy is to use the built-in function [dict()].
+
+<img width="711" height="227" alt="image" src="https://github.com/user-attachments/assets/613bfec5-10ed-49ef-9731-d3deac17e289" />
+
+Day-4:(06.03.26)
