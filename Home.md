@@ -623,3 +623,41 @@ we cannot copy a dictionary simply by typing dict2 = dict1, because: dict2 will 
 <img width="711" height="227" alt="image" src="https://github.com/user-attachments/assets/613bfec5-10ed-49ef-9731-d3deac17e289" />
 
 Day-4:(06.03.26)
+
+**13.conditional statement**
+
+1. pass statement
+
+                                   The pass statement is useful in several situations:
+
+                                               When you're creating code structure but haven't implemented the logic yet
+
+                                               When a statement is required syntactically but no action is needed
+
+                                               As a placeholder for future code during development
+
+                                               In empty functions or classes that you plan to implement later
+
+<img width="362" height="134" alt="image" src="https://github.com/user-attachments/assets/60158efe-4f1d-4903-9199-76ee25c3bb7f" />
+
+2. match condition
+
+<img width="497" height="433" alt="image" src="https://github.com/user-attachments/assets/bbecee22-b607-4cd3-827b-6a386364753e" />
+
+3.break : With the [break] statement we can stop the loop even if the while condition is true
+
+<img width="303" height="168" alt="image" src="https://github.com/user-attachments/assets/eeeda977-4ac6-4707-9818-67bc384b42e6" />
+
+4.continue :With the [continue] statement we can stop the current iteration, and continue with the next
+
+<img width="643" height="210" alt="image" src="https://github.com/user-attachments/assets/961a8b35-3da2-43d8-8d47-c3cc70f94a93" />
+
+5. in for loop if break come means else part will no executed
+ 
+<img width="626" height="183" alt="image" src="https://github.com/user-attachments/assets/19f44ec8-366e-4ce9-83d0-d531a9ba0489" />
+
+
+**14.Functions**
+
+
+
