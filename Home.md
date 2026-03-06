@@ -717,5 +717,15 @@ Function is a reusable block of code used to perform a specific task in Python. 
 
 6.Recursion :a function calling itself
 
+<img width="730" height="915" alt="image" src="https://github.com/user-attachments/assets/32fb3222-2624-4c35-984d-116f6db6a0b7" />
+
+7.Generator (uses 'Yields' instead of return)
+
+Function that behaves like an iterator(it can be used in a for loop)
+
+pause a function,returns a value , then resumes the function
+
+Iterate without loading everything into memory(ex: reading large files)
+
 
 
