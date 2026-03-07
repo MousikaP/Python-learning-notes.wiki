@@ -73,3 +73,32 @@ Use the sort_keys parameter to specify if the result should be sorted or not:
 
 <img width="902" height="650" alt="image" src="https://github.com/user-attachments/assets/85911720-741d-4648-bc3b-793ee5a86645" />
 
+
+5.RegEx or Regular Expression
+
+RegEx (Regular Expression) is used to search, match, or manipulate text patterns.
+
+<img width="793" height="293" alt="image" src="https://github.com/user-attachments/assets/a9ebf9d5-efcf-40dd-abbc-4406ec79a169" />
+
+
+<img width="596" height="863" alt="image" src="https://github.com/user-attachments/assets/cddf756d-0e8e-47fb-9e2a-4a9556e7db7b" />
+
+
+<img width="720" height="567" alt="image" src="https://github.com/user-attachments/assets/a42e169a-36eb-4c93-acb5-3df8f98e739b" />
+
+
+<img width="839" height="98" alt="image" src="https://github.com/user-attachments/assets/1ddfc4b2-d415-4d04-8fa9-79ad1bf0f4e3" />
+
+
+<img width="997" height="160" alt="image" src="https://github.com/user-attachments/assets/8897cd72-3c4e-4d7e-8fe4-f12b3a88e09f" />
+
+
+<img width="1041" height="192" alt="image" src="https://github.com/user-attachments/assets/49366e78-20c5-452b-8b26-cee99d642162" />
+
+
+<img width="745" height="218" alt="image" src="https://github.com/user-attachments/assets/e11fbdd7-99ed-4a66-b83a-aec7c566e848" />
+
+
+<img width="1100" height="203" alt="image" src="https://github.com/user-attachments/assets/4e9c8b41-62f7-4430-a20b-fcee83a7b47b" />
+ 
+
