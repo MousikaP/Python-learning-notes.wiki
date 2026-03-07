@@ -74,7 +74,7 @@ Use the sort_keys parameter to specify if the result should be sorted or not:
 <img width="902" height="650" alt="image" src="https://github.com/user-attachments/assets/85911720-741d-4648-bc3b-793ee5a86645" />
 
 
-5.RegEx or Regular Expression
+**5.RegEx or Regular Expression**
 
 RegEx (Regular Expression) is used to search, match, or manipulate text patterns.
 
@@ -101,4 +101,13 @@ RegEx (Regular Expression) is used to search, match, or manipulate text patterns
 
 <img width="1100" height="203" alt="image" src="https://github.com/user-attachments/assets/4e9c8b41-62f7-4430-a20b-fcee83a7b47b" />
  
+
+**6.try exception**
+
+<img width="972" height="235" alt="image" src="https://github.com/user-attachments/assets/0497656b-300a-430a-a4ab-7c2af7eeca07" />
+
+7.Python virtualEnv
+
+<img width="509" height="931" alt="image" src="https://github.com/user-attachments/assets/4b3549fa-9e9d-4ed5-838d-204f26bff5df" />
+
 
