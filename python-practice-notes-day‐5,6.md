@@ -106,8 +106,9 @@ RegEx (Regular Expression) is used to search, match, or manipulate text patterns
 
 <img width="972" height="235" alt="image" src="https://github.com/user-attachments/assets/0497656b-300a-430a-a4ab-7c2af7eeca07" />
 
-7.Python virtualEnv
+**7.Python virtualEnv**
 
 <img width="509" height="931" alt="image" src="https://github.com/user-attachments/assets/4b3549fa-9e9d-4ed5-838d-204f26bff5df" />
 
 
+**8.OPPS**
