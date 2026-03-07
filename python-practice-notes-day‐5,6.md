@@ -1,4 +1,4 @@
-Day-4:(07.03.26)
+                                                             **  Day-5:(07.03.26)**
 
 **1.Iterators:**
  
@@ -47,3 +47,29 @@ by using from keyword
 
 
 <img width="1274" height="489" alt="image" src="https://github.com/user-attachments/assets/6e2f6e17-e1e4-4acc-bb8b-ca42f4158357" />
+
+
+**4. Python Json**: (Python has a built-in package called json, which can be used to work with JSON data.)
+
+JSON is a syntax for storing and exchanging data.
+
+JSON is text, written with JavaScript object notation.
+
+<img width="816" height="283" alt="image" src="https://github.com/user-attachments/assets/b293552b-d353-4909-a674-d039034afd03" />
+
+
+<img width="626" height="260" alt="image" src="https://github.com/user-attachments/assets/e74014c9-d9d5-46a5-8317-158b5887aeaf" />
+
+
+<img width="742" height="191" alt="image" src="https://github.com/user-attachments/assets/fcdedda8-798b-4486-a954-b88aabab5ee4" />
+
+<img width="966" height="353" alt="image" src="https://github.com/user-attachments/assets/06cb9679-3e36-4044-84c7-7d7258900049" />
+
+indent and seperator
+
+<img width="1220" height="657" alt="image" src="https://github.com/user-attachments/assets/add709a2-6feb-4843-bd15-676def73d4de" />
+
+Use the sort_keys parameter to specify if the result should be sorted or not:
+
+<img width="902" height="650" alt="image" src="https://github.com/user-attachments/assets/85911720-741d-4648-bc3b-793ee5a86645" />
+
