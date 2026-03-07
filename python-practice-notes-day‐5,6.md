@@ -111,4 +111,4 @@ RegEx (Regular Expression) is used to search, match, or manipulate text patterns
 <img width="509" height="931" alt="image" src="https://github.com/user-attachments/assets/4b3549fa-9e9d-4ed5-838d-204f26bff5df" />
 
 
-**8.OPPS**
+**8.OOPS**
