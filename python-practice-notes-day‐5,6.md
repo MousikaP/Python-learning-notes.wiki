@@ -111,4 +111,23 @@ RegEx (Regular Expression) is used to search, match, or manipulate text patterns
 <img width="509" height="931" alt="image" src="https://github.com/user-attachments/assets/4b3549fa-9e9d-4ed5-838d-204f26bff5df" />
 
 
+
+
+
 **8.OOPS**
+
+__init__ means initialize object.
+
+It is used to give values to object variables.
+
+Without self, Python would not know which object's properties you want to access
+
+The self parameter links the method to the specific object
+
+self Does Not Have to Be Named "self"
+
+It does not have to be named self, you can call it whatever you like, but it has to be the first parameter of any method in the class
+
+
+<img width="743" height="402" alt="image" src="https://github.com/user-attachments/assets/19b987a9-c49b-4699-8b4e-9425545b3fc8" />
+
