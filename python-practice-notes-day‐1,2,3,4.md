@@ -1,7 +1,8 @@
 
  ****EVERYTHING IS OBJECT IN PYTHON**** (Python is object oriented program)
 
-DAY-1:(03.03.26)
+                                                                      DAY-1:(03.03.26)
+
 
 1.Memory management in python:
 
@@ -29,7 +30,9 @@ print(id(a)
 
      2.Everything in Python is the object.objects are created on the heap.Every object will have an address and the address is always stored in the reference.Reference is created on the stack 
 
-Day-2:(04.03.26)
+
+                                                                   Day-2:(04.03.26)
+
 
 #learn from w3-school
 
@@ -409,7 +412,8 @@ Identity operators are used to compare the objects, not if they are equal, but i
 <img width="887" height="251" alt="image" src="https://github.com/user-attachments/assets/280487fd-a5bd-48f6-bea4-4128e368f04e" />
 
 
-Day-3:(05.03.26)
+                                                                      Day-3:(05.03.26)
+
 
 -->del :del will delete the entire list
 
@@ -622,7 +626,10 @@ we cannot copy a dictionary simply by typing dict2 = dict1, because: dict2 will 
 
 <img width="711" height="227" alt="image" src="https://github.com/user-attachments/assets/613bfec5-10ed-49ef-9731-d3deac17e289" />
 
-Day-4:(06.03.26)
+
+                                                                           Day-4:(06.03.26)
+
+
 
 **13.conditional statement**
 
