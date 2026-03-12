@@ -4,7 +4,7 @@
 
 ### 1. Using square bracket []
 
-1. Empty list
+a. Empty list
 
 ```python
 l1=[]
