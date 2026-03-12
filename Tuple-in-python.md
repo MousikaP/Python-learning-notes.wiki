@@ -1,8 +1,1 @@
-                                                     
-                                                   ordered
-
-                                                   unchangeable
-
-                                                   allow duplicate
-
-                                                    immutable
+# create Tuple Item
