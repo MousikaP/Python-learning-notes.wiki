@@ -150,7 +150,7 @@ print(t1)
 ```
 ### 2. Use concatenation to create a new tuple 
 
-*To add items:
+* To add items:
 
 ```python
 t1 = ("apple", "banana", "cherry")
