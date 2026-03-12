@@ -74,7 +74,7 @@ a. Positive Indexing
 l1=["apple","banana","gova"]
 print(l1[0])   # output : apple
 print(l1[1])    # output : banana
-print(l1.[5])   # IndexError: list index out of range
+print(l1.[5])   **# IndexError: list index out of range**
 ```
 b. Negative Indexing
 
@@ -213,4 +213,26 @@ l1.reverse()
 print(l1)
 # Output: [5, 4, 3, 2, 1]
 ```
+## Delete a list
 
+### 1. Removing Specific Items
+
+a. By Value: Use the remove() method to remove the first occurrence of a specified value.
+    
+```python
+l1 = ['apple', 'banana', 'cherry', 'apple']
+l1.remove('apple')
+print(l1)
+# Output: ['banana', 'cherry', 'apple']
+```
+* if the value is not found
+
+```python
+l1 = ['apple', 'banana', 'cherry', 'apple']
+l1.remove('apple')
+print(l1)
+**#ValueError: list.remove(x): x not in list**
+```
+b. By Index : Use the del statement or the pop() method with the item's index
+
+* 
