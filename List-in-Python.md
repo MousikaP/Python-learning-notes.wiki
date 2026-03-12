@@ -47,5 +47,5 @@ l1=list("hello")
 
 ```python
 l1=list(range(1,8))         # start at 1(included) and end at 7(not include 8)
-# output : [1,2,3,4,5,6,7]
+# _output : [1,2,3,4,5,6,7]_
 ```
