@@ -74,7 +74,7 @@ a. Positive Indexing
 l1=["apple","banana","gova"]
 print(l1[0])   # output : apple
 print(l1[1])    # output : banana
-print(l1.[5])   **# IndexError: list index out of range**
+print(l1.[5])   # IndexError: list index out of range
 ```
 b. Negative Indexing
 
@@ -225,14 +225,81 @@ l1.remove('apple')
 print(l1)
 # Output: ['banana', 'cherry', 'apple']
 ```
-* if the value is not found
+**if the value is not found**
 
 ```python
 l1 = ['apple', 'banana', 'cherry', 'apple']
 l1.remove('apple')
 print(l1)
-**#ValueError: list.remove(x): x not in list**
+#ValueError: list.remove(x): x not in list
 ```
 b. By Index : Use the del statement or the pop() method with the item's index
 
-* 
+* del statement: Removes the item at a specific index without returning it.
+
+```python
+l1 = ['apple', 'banana', 'cherry']
+del l1[1]
+print(l1)
+# Output: ['apple','cherry']
+```
+* pop() method: with index
+
+```python
+l1 = ['apple', 'banana', 'cherry']
+removed_item=l1.pop(1)
+print(l1)                      # Output: ['apple', 'cherry']
+print(removed_item)            # Output : banana
+```
+* pop() method: with out index
+
+```python
+l1 = ['apple', 'banana', 'cherry']
+removed_item=l1.pop()
+print(l1)                      # Output: ['apple', 'banana']
+print(removed_item)            # Output : cherry
+```
+### 2. Removing Multiple Items
+
+a. By Index Range: Use the del statement with slice notation to remove a range of elements.
+
+```python
+l1 = ['a', 'b', 'c', 'd', 'e']
+del l1[1:4]                      # removes elements at index 1, 2, and 3
+print(l1)
+# Output: ['a', 'e']
+```
+b. Based on a Condition: Use a list comprehension to create a new list that excludes items based on a condition. 
+
+```python
+l1 = [1, 2, 3, 4, 5, 6]
+# Create a new list with only odd numbers (excluding even)
+l2 = [x for x in my_list if x % 2 != 0]
+print(l2)
+# Output: [1, 3, 5]
+```
+### 3. Clearing or Deleting the Entire List
+
+a. Clear all elements (keep the list object): 
+
+```python
+l1=[1,2,3,4]
+l1.clear()
+print(l1)
+# Output: [] 
+```
+**By using del with slicing --> will give empty list**
+
+l1=[1,2,3,4]
+del l1[:]
+print(l1)
+# Output: [] 
+```
+b. Delete the entire list object (remove the variable name): 
+
+```python
+l1 = [1, 2, 3, 4]
+del l1
+print(l1)
+# This would raise a NameError
+```
