@@ -118,7 +118,8 @@ fruits = ["apple", "banana" , "mango"]
 for i,v in enumerate(fruits):
   print(f"Index : {i} - Value : {v})
 ```
-### c. Acessing Element in Nested List
+
+## 3. Acessing Element in Nested List
 
 ```python
 l1=[[1,2,3],[4,5,6],[7,8,9]]
