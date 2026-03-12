@@ -135,7 +135,9 @@ print(l1[2][0])    # output : 3
 
 ## Update a List
 
-### 1. Change a Single Element --> 1. Convert the tuple to a list and back (Recommended for multiple changes) 
+### 1. Change a Single Element 
+
+**Convert the tuple to a list and back (Recommended for multiple changes)** 
 
 ```python
 t1= ("apple", "banana" , "mango")
