@@ -2,7 +2,7 @@
 
 ## Create a List
 
-#### 1. Using square bracket []
+1. Using square bracket []
 
      -Empty list
 
