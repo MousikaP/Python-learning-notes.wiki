@@ -289,7 +289,7 @@ print(l1)
 # Output: [] 
 ```
 **By using del with slicing --> will give empty list**
-
+```python
 l1=[1,2,3,4]
 del l1[:]
 print(l1)
