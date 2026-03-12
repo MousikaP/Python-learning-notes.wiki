@@ -4,12 +4,12 @@
 
 ### 1. Using square bracket []
 
-* Empty list
+1. Empty list
 
 ```python
 l1=[]
 ```
-* List with items
+1. List with items
 
 ```python
 fruits=["apple","banana","mango"]  # List of Strings
@@ -47,5 +47,5 @@ l1=list("hello")
 
 ```python
 l1=list(range(1,8))         # start at 1(included) and end at 7(not include 8)
-# _output : [1,2,3,4,5,6,7]_
+# output : [1,2,3,4,5,6,7]
 ```
