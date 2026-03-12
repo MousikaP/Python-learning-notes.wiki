@@ -100,6 +100,7 @@ print(l1[::2])             # output : ['apple','gova','pine']
 print(l1[-3:-1])           # output : ['gova', 'cherry']
 
 print(l1[-1:-3])           # output : []
+```
 
 ### 3. Iterating Through List
 
@@ -118,5 +119,9 @@ for i,v in enumerate(fruits):
   print(f"Index : {i} - Value : {v})
 ```
 ### c. Acessing Element in Nested List
+
+```python
 l1=[[1,2,3],[4,5,6],[7,8,9]]
+
 print(l1[1][2])    # output : 6
+```
