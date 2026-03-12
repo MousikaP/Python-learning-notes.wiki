@@ -5,8 +5,6 @@
 1. Using square bracket []
 
      - Empty list
-
-          ```python```
-
-             l1=[]
-
+```python
+l1=[]
+```
