@@ -1,4 +1,4 @@
-# List Operations
+# List Operations -CRUD
 
 ## Create a List
 
@@ -18,7 +18,7 @@ numbers=[1,2,3,4]                 #list of numbers
 
 mixed=["apple",1,False,67.83]     #List with mixed data type
 ```
-c.Nested List
+c. Nested List
 
 ```python
 l1=[[1,2,3],[4,5,6],[7,8,9]]
@@ -37,7 +37,7 @@ b. From a tuple
 l1=list((1,2,3,4,5))
 # output : [1,2,3,4,5]
 ```
-c.From a String
+c. From a String
 
 ```python
 l1=list("hello")
@@ -49,7 +49,7 @@ d. From a range
 l1=list(range(1,8))         # start at 1(included) and end at 7(not include 8)
 # output : [1,2,3,4,5,6,7]
 ```
-### 3.Using List Comprehension
+### 3. Using List Comprehension
 
 ```python
 #create a list of fruits containing the 'a'
@@ -57,7 +57,7 @@ fruits=["apple","banana","kiwi","mango","pine"]
 l1=[x for x in fruits if "a" in x]
 # output: ["apple","banana","mango"]
 ```
-### 4.create a list with Repeated Elements
+### 4. create a list with Repeated Elements
 
 ```python
 l1=[5,3,1]*3
@@ -126,3 +126,91 @@ l1=[[1,2,3],[4,5,6],[7,8,9]]
 
 print(l1[1][2])    # output : 6
 ```
+
+## Update a List
+
+### 1. Change a Single Element
+
+```python
+l1= ["apple", "banana" , "mango"]
+
+# change the second item (index 1)
+l1[1]="gova"
+print(l1)
+# output: ['apple','gova','mango']
+```
+### 2. Adding Items
+
+a. append() : Adds a Single item to the end of the list.
+
+```python 
+l1= ["apple", "banana" , "mango"]
+l1.append("orange")
+print(l1)
+# output : ['apple', 'banana' , 'mango', 'orange']   
+```
+b. insert() : Inserts an item at a specified index.
+
+```python
+l1= ["apple", "banana" , "mango"]
+l1.insert(1,"orange")
+print(l1)
+# output : ['apple', 'orange', 'banana' , 'mango'] 
+```
+c. extend() : Adds the elements of another iterable (list, tuple, etc.) to the end of the current list.
+
+```python
+l1=["apple","banana"]
+l2=("mango","gova")
+l1.extend(l2)
+print(l1)
+# output : ['apple', 'banana', 'mango', 'gova']
+```
+### 3. Changing Multiple Elements (Slicing)
+
+```python
+l1 = [10, 20, 30, 40, 50]
+# Replace elements at indices 1, 2, and 3 with new values
+l1[1:4] = [21, 31, 41]
+print(l1)
+# Output: [10, 21, 31, 41, 50]
+```
+### 4. Modifying Elements with a Loop or List Comprehension 
+
+a. Using enumerate() in a loop to modify in-place:
+
+```python
+l1 = [1, 2, 3, 4]
+for i, v in enumerate(l1):
+    if v % 2 == 0:
+        l1[i] = v * 2
+print(l1)
+# Output: [1, 4, 3, 8]
+```
+b. Using a list comprehension to create a new list:
+
+```python
+l1 = [1, 2, 3, 4]
+l2 = [x * 2 if x % 2 == 0 else x for x in my_list]
+print(l2)
+# Output: [1, 4, 3, 8]
+```
+
+### 5. Sorting and Reversing
+
+a. sort() : Sorts the list in place.
+
+```python
+l1= [4, 2, 6, 5, 1, 3]
+l1.sort()
+print(l1)
+# Output: [1, 2, 3, 4, 5, 6]
+```
+b. reverse(): Reverses the elements of the list in place.
+```python
+l1=[1,2,3,4,5]
+l1.reverse()
+print(l1)
+# Output: [5, 4, 3, 2, 1]
+```
+
