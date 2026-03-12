@@ -9,7 +9,7 @@
 ```python
 l1=[]
 ```
-     + List with items
++ List with items
 ```python
 fruits=["apple","banana","mango"]  # List of Strings
 numbers=[1,2,3,4] #list of numbers
