@@ -86,7 +86,7 @@ print(l1[0])
 ```
 ## Update a Set
 
-1. Add a single element 
+### 1. Add a single element 
 ```python
 s1 = {"apple", "banana"}
 s1.add("cherry")
@@ -94,7 +94,7 @@ print(s1)
 # Output: {'apple', 'banana', 'cherry'} (order may vary)
 
 ```
-2. Add multiple elements (Union) 
+### 2. Add multiple elements (Union) 
 
 * Using the update() method:
 
@@ -107,6 +107,7 @@ print(s1)
 # Output: {'apple', 'banana', 'kiwi', 'orange', 'grape'}
 ```
 * Using the | (union) operator:
+
 ```python
 s1 = {"apple", "banana"}
 l1t = ["kiwi", "orange"]
