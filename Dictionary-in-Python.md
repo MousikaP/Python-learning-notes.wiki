@@ -4,7 +4,7 @@
 
 ### 1. Using Curly Braces {} 
 
-    **Syntax: dictionary_name = {key1: value1, key2: value2} **       
+    *Syntax: dictionary_name = {key1: value1, key2: value2} *      
 
 a. Empty dictionary {}
 
@@ -200,4 +200,27 @@ d1 = {"brand": "Ford", "model": "Mustang", "year": 1964}
 removed_value = d1.pop("model")
 # removed_value is: "Mustang"
 # d1 is now: {"brand": "Ford", "year": 1964}
+```
+
+* popitem() method : This method removes and returns the last inserted key-value pair as a tuple
+```python
+d1 = {"brand": "Ford", "model": "Mustang", "year": 1964}
+removed_item = d1.popitem()
+# removed_item is: ("year", 1964)
+# d1 is now: {"brand": "Ford", "model": "Mustang"}
+```
+### 2. Clear all items from a dictionary
+
+```python
+
+d1 = {"brand": "Ford", "model": "Mustang", "year": 1964}
+d1.clear()
+# d1 is now: {}
+```
+### 3. Delete the entire dictionary object 
+
+```python
+d1 = {"brand": "Ford", "model": "Mustang", "year": 1964}
+del d1
+# Attempting to use d1 after this point will result in a NameError
 ```
