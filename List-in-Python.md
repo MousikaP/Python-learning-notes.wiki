@@ -229,7 +229,7 @@ print(l1)
 
 ```python
 l1 = ['apple', 'banana', 'cherry', 'apple']
-l1.remove('apple')
+l1.remove('mango')
 print(l1)
 #ValueError: list.remove(x): x not in list
 ```
