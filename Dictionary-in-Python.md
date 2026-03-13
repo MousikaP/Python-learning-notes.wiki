@@ -110,7 +110,7 @@ print(items)
 # Output: dict_items([('brand', 'Ford'), ('model', 'Mustang'), ('year', 1964)])
 ```
 
-## 3. Iterating Through a Dictionary
+### 3. Iterating Through a Dictionary
 
 ```python
 d1 = {"brand": "Ford", "model": "Mustang", "year": 1964}
