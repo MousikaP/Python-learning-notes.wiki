@@ -182,7 +182,7 @@ print(t)
 
 ## Delete a list
 
-1. Delete the Entire Tuple 
+### 1. Delete the Entire Tuple 
 ```python
 t1=("apple","banana","cherry")
 # Delete the entire tuple
@@ -190,7 +190,7 @@ del t1
 print(t1)         # Trying to print the tuple after deletion will raise a NameError
 
 ```
-2. "Delete" a Specific Item (Workaround) 
+### 2. Delete" a Specific Item (Workaround) 
 
 ```python
 t1=("apple","banana","cherry")
@@ -200,7 +200,7 @@ t1=tuple(l1)
 print(t1)
 # Output: ('apple', 'cherry')
 ```
-3. Create a New Tuple Using Slicing or Comprehension 
+### 3. Create a New Tuple Using Slicing or Comprehension 
 
 a.Using Slicing
 
