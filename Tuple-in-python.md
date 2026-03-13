@@ -182,3 +182,38 @@ print(t)
 
 ## Delete a list
 
+1. Delete the Entire Tuple 
+```python
+t1=("apple","banana","cherry")
+# Delete the entire tuple
+del t1
+print(t1)         # Trying to print the tuple after deletion will raise a NameError
+
+```
+2. "Delete" a Specific Item (Workaround) 
+
+```python
+t1=("apple","banana","cherry")
+l1=[*t1]
+l1.remove("banana")
+t1=tuple(l1)
+print(t1)
+# Output: ('apple', 'cherry')
+```
+3. Create a New Tuple Using Slicing or Comprehension 
+
+a.Using Slicing
+
+```python
+t1=("apple","banana","cherry")
+t2=t1[1:]
+print(t2)
+# Output: ('banana', 'cherry')
+``` 
+b. Using a Generator/List Comprehension (for specific values/conditions)
+
+t1 = (1, 5, 3, 6, 8, 3)
+t2= tuple(x for x in t1 if x!=3)
+print(t2)
+# Output: (1, 5, 6, 8)
+```
