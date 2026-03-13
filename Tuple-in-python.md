@@ -211,7 +211,7 @@ print(t2)
 # Output: ('banana', 'cherry')
 ``` 
 b. Using a Generator/List Comprehension (for specific values/conditions)
-
+```python
 t1 = (1, 5, 3, 6, 8, 3)
 t2= tuple(x for x in t1 if x!=3)
 print(t2)
