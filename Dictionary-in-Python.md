@@ -4,7 +4,7 @@
 
 ### 1. Using Curly Braces {} 
 
-    *Syntax: dictionary_name = {key1: value1, key2: value2} *      
+    **Syntax: dictionary_name = {key1: value1, key2: value2}**      
 
 a. Empty dictionary {}
 
