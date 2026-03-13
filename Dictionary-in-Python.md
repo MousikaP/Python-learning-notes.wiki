@@ -125,3 +125,79 @@ for value in d1.values():
 for key, value in d1.items():
   print(f"{key}: {value}")
 ```
+## Update a dictionary
+
+1. Using Direct Assignment ([] =)
+
+* To modify an existing value
+
+```python
+
+d1 = {'a': 1, 'b': 2}
+d1['a'] = 100  # Updates the value for key 'a'
+print(d1)
+# Output: {'a': 100, 'b': 2}
+```
+* To add a new key-value pair
+
+```python
+d1 = {'a': 1, 'b': 2}
+d1['c'] = 3    # Adds a new key-value pair
+print(d1)
+# Output: {'a': 1, 'b': 2, 'c': 3}
+```
+
+### 2. Using the update() Method
+
+a. Update with another dictionary
+```python
+d1 = {'a': 1, 'b': 2}
+d2 = {'b': 5, 'c': 7}
+d1.update(d2)
+print(d1)
+# Output: {'a': 1, 'b': 5, 'c': 7}
+```
+b. Update with an iterable (list of tuples)
+```python
+d1 = {'x': 10}
+d1.update([('y', 20), ('z', 30)])
+print(d1)
+# Output: {'x': 10, 'y': 20, 'z': 30}
+```
+c. Update using keyword arguments
+```python
+d1 = {'p': 1}
+d1.update(q=2, r=3)
+print(d1)
+# Output: {'p': 1, 'q': 2, 'r': 3}
+```
+### 3. Using the Merge Operator
+```python
+d1 = {'a': 1, 'b': 2}
+d2 = {'b': 5, 'c': 7}
+d3 = dict1 | dict2
+print(d3)
+# Output: {'a': 1, 'b': 5, 'c': 7}
+print(d1)
+# Output: {'a': 1, 'b': 2} (original dictionary is unchanged)
+```
+
+## Delete a Dictionary
+
+### 1. Delete a specific key-value pair 
+
+* del keyword: This is the most common and efficient way to remove a key when you don't need its value returned.
+
+```python
+my_dict = {"brand": "Ford", "model": "Mustang", "year": 1964}
+del my_dict["model"]
+# my_dict is now: {"brand": "Ford", "year": 1964}
+```
+* pop() method
+
+```python
+d1 = {"brand": "Ford", "model": "Mustang", "year": 1964}
+removed_value = d1.pop("model")
+# removed_value is: "Mustang"
+# d1 is now: {"brand": "Ford", "year": 1964}
+```
