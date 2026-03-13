@@ -127,7 +127,7 @@ for key, value in d1.items():
 ```
 ## Update a dictionary
 
-1. Using Direct Assignment ([] =)
+### 1. Using Direct Assignment ([] =)
 
 * To modify an existing value
 
