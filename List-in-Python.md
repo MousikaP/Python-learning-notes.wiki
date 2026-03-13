@@ -191,7 +191,7 @@ b. Using a list comprehension to create a new list:
 
 ```python
 l1 = [1, 2, 3, 4]
-l2 = [x * 2 if x % 2 == 0 else x for x in my_list]
+l2 = [x * 2 if x % 2 == 0 else x for x in l1]
 print(l2)
 # Output: [1, 4, 3, 8]
 ```
